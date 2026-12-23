@@ -1,0 +1,1420 @@
+{
+  "buildDate": "1405/10/02",
+  "buildNumber": 13,
+  "files": [
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Firewall.cmd",
+      "sha256": "f968920f5828974e947ee277ea8b4357195fe23183435c4a3afa52564adb08e5",
+      "size": 1293
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Icon.png",
+      "sha256": "a2f89e10e31c739f0cd082518adde5f6ccf2eb63f7d9451ac8718515cb28d244",
+      "size": 859068
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Concurrent.dll",
+      "sha256": "1967edf825a01350740017d223593cc86ea82dbf48f8be41cbbc2226306a22f8",
+      "size": 35464
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Concurrentd.dll",
+      "sha256": "f10ec54602d74306d22128c430d9310cfee1cf8e7488936bd92ef074f3232764",
+      "size": 99976
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Core.dll",
+      "sha256": "0cc62e841959fb8f6d366ea116c6f6bbc273e30f0ef90d8aa2e4adeb81fd63f8",
+      "size": 6159496
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Cored.dll",
+      "sha256": "0c14f3cc3203f773bfc4eab57d5ba1b5c053f319cedae98b72ffe560cc81d6af",
+      "size": 16642696
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6DBus.dll",
+      "sha256": "ae0383035e97d75741f962eaf5f347d5b66e206022d2c2c948fc0bbe560b493c",
+      "size": 716424
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6DBusd.dll",
+      "sha256": "ac09f60740c30aed171006176ce1dc361c3b9bf825e250e08ae833fd05c63622",
+      "size": 2699400
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Designer.dll",
+      "sha256": "bd557beff1edb144e7b82f4e6946e4bab8645679c054ced5b4112c4d3b12092f",
+      "size": 5270152
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6DesignerComponents.dll",
+      "sha256": "4ffbca666c5dd600608ca09b8d82dfe250026ecb5cc8d00e6aba4dcf74e49687",
+      "size": 2534024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6DesignerComponentsd.dll",
+      "sha256": "133f2a286687bc1c09bbf4397b532a848d2990ee1c965977bb825c7128efd911",
+      "size": 9583240
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Designerd.dll",
+      "sha256": "1c243ffd18dd3d217ebbd90b6a43d7ef2806b789cd5d0e818427d2b8f4041946",
+      "size": 12081800
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Gui.dll",
+      "sha256": "ca9f20d9b59d5bc321a87005b926b853ebcd6a2394823e14d3c8b5fc5702fa8c",
+      "size": 9285768
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Guid.dll",
+      "sha256": "5d3d658693f359ab0c2c1be72f915c7fa4a86075f74e87086f6bd50af9067949",
+      "size": 26657416
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Help.dll",
+      "sha256": "bdd25f2c40cc246b5c1310a56536c8d4bbea4d611fba2f05e7f6ff9c6aed2f96",
+      "size": 588424
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Helpd.dll",
+      "sha256": "a5afe9de84586a49a9cf421d2283252612d2a550893d3a91fad09659624466c2",
+      "size": 1934472
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsAnimation.dll",
+      "sha256": "e43da626b14055570da9ba66cc9f80319332c9ba48563920d3430e325348b777",
+      "size": 54920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsAnimationd.dll",
+      "sha256": "e06f4812ef2df73c1b61054ac5314ba31cd9bb831cb2de18a4da6f470f616e63",
+      "size": 227976
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsFolderListModel.dll",
+      "sha256": "55fb45369b529bbf0334d5dbd452349961962cf5b094f14c09060534dc060c25",
+      "size": 110216
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsFolderListModeld.dll",
+      "sha256": "aec44eadfb13d3d809cd63c830564b1a36b5bb7656fb39214b91a5a28e24683e",
+      "size": 346760
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsPlatform.dll",
+      "sha256": "54c954a15c38518f5a4d2b4f1b78cc64370f999903f6ede0e1c4ce8a948b1b97",
+      "size": 285320
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsPlatformd.dll",
+      "sha256": "e1779db4cb06c1d618db23c8e630a794a102ba1a9d4b84e42177d8c537336183",
+      "size": 1009288
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsQmlModels.dll",
+      "sha256": "cc6b680d1e44074ca35c15d544e7a685e83156e3cc2efb1f6a8a460c26d0e294",
+      "size": 174728
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsQmlModelsd.dll",
+      "sha256": "999932333f4dafd9a0d1e8c097d69f500e02ae80a2f5d4265d1f4fa87a7183aa",
+      "size": 549512
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsSettings.dll",
+      "sha256": "a17cfc091e051a39c1d5a17bf998f46defb77b76b3fcd5ac2d1b8f2d962b56b5",
+      "size": 60552
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsSettingsd.dll",
+      "sha256": "5e3af8fb4e27ff9b700c7ad4394b761fc9ca1e640e99c00b1849f5a83f7ea5a8",
+      "size": 189576
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsSharedImage.dll",
+      "sha256": "bddab90ea45a2c5794edcfbfc279f839a76540cc741355fd86104bde534b19bb",
+      "size": 55944
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsSharedImaged.dll",
+      "sha256": "f513f2e05df6dd97ddaa6557faf5cd4b692b3267070dc514a0e3b67fc9b2e52e",
+      "size": 180872
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsWavefrontMesh.dll",
+      "sha256": "411ea3278066c4da3b52581c692c6528d4849ada377ebbddd9f21aad12d49edf",
+      "size": 60040
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6LabsWavefrontMeshd.dll",
+      "sha256": "a3042c4f5420e6371b2f9de0a5b20e18b10e25ab3c89f564f927392ee07b34a6",
+      "size": 211080
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Multimedia.dll",
+      "sha256": "ff4bd7edd5d1def45b9975d972a2e070a557883856de7461a26b1e5715553e3f",
+      "size": 975872
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6MultimediaWidgets.dll",
+      "sha256": "e3b4ac7efc3d63fc899885423f537487d252c0168d9e4160889e68d63cbe8374",
+      "size": 49152
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Network.dll",
+      "sha256": "2c2f65c70989646f06d668883c031f06fac3f8de1f459278c94cc50dfe89988d",
+      "size": 1755784
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Networkd.dll",
+      "sha256": "85644812472d85d39d1210f1d8cfaf688f72c02d5e83bf87d4ef19a1f4f8d456",
+      "size": 5319816
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6OpenGL.dll",
+      "sha256": "85fdcd74cd4a8f6a25a0a4adc7f1e83a1a6e7c17f85b4aec06ad0c80bf827a50",
+      "size": 1970824
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6OpenGLWidgets.dll",
+      "sha256": "c1b46e207730148e7193a2212d3694e86af690fb902687cbf5c33562eec76101",
+      "size": 64136
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6OpenGLWidgetsd.dll",
+      "sha256": "d35af92ff74598c74a2bcd3b7f526e20af683a992e639cb05349ace60a95a59d",
+      "size": 149128
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6OpenGLd.dll",
+      "sha256": "3f64ef1f99470e293936279ea04ad561190c2602788004a98be3e7ff82c97237",
+      "size": 4802696
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Positioning.dll",
+      "sha256": "584c674a0b09f95ad64ad66555ab6297f37eb8746129b125374399ceb0826e19",
+      "size": 516232
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6PrintSupport.dll",
+      "sha256": "63df78262287aa98c85b04a15a84f8ff5ef7a787b58ad91ea5bf89de776ba847",
+      "size": 404104
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6PrintSupportd.dll",
+      "sha256": "212377032bcf2fe7420abda965e599d9a01cc4b537f84737a358b4f4a13d6530",
+      "size": 1057416
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Qml.dll",
+      "sha256": "5a322b9ea0d262dc7f9c88960a2ceb5ad353911c21f52feba2935a4e67f5f6b9",
+      "size": 5250184
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlCompiler.dll",
+      "sha256": "dbf643bc5dab5cb6b2e51b98671f1fd3a68556a7201b3e8ff7f05bbfed66dc33",
+      "size": 2453128
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlCompilerd.dll",
+      "sha256": "bf69e0c08bc38b7ef2e1cb4a6cfd5b3b1f5238b2bcc6822608c3ed7918e7d6f0",
+      "size": 5535880
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlCore.dll",
+      "sha256": "d4b7816da93c37e78e27b23673a745dc0f561f32da1ac5bec30808eb7bc32d42",
+      "size": 132744
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlCored.dll",
+      "sha256": "47cea5f49df47c9ca7397d1e8559a633d3e08549db2c201e696450417067d1ae",
+      "size": 449672
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlLocalStorage.dll",
+      "sha256": "789c8b16b8fe74e938004292246ac7ff9602f0496b788604bad3a59513a54bba",
+      "size": 62600
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlLocalStoraged.dll",
+      "sha256": "6a223ac58f898794e5d072485cc7d531eb9ab3bd7d53b79a48c2efc53bd6b2cf",
+      "size": 200328
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlMeta.dll",
+      "sha256": "329ff4a43416da0050118aa3d215a588653b580f270d85ccb6472ac9495e12e5",
+      "size": 150152
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlMetad.dll",
+      "sha256": "1fe76bc7b4a012628642d7bf90dfb6c13b7098d3dbf06432ec699a44ed498114",
+      "size": 573064
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlModels.dll",
+      "sha256": "389367c7afbbb4c5703f97bbc03440370482dd1ce4dc8b80a226c2f0b975c6b2",
+      "size": 739464
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlModelsd.dll",
+      "sha256": "fc9e5e67416383dc1f13f0ac59813eeeb30b3db16f68798ea9441eff4c308359",
+      "size": 2575496
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlNetwork.dll",
+      "sha256": "5d1de4b3ace64dddbb498c51c89647b481c6e10490402be6880fb45ca09e82b4",
+      "size": 126088
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlNetworkd.dll",
+      "sha256": "dd1620cdb200be9f41d91331c653e9e85b15eafe10267aae999866fe9f862f0c",
+      "size": 530568
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlWorkerScript.dll",
+      "sha256": "a208b780f9f9a6a9bf767ae16f2991e9f9c57c5a8fb7a1043b56e29b694a8a5c",
+      "size": 75400
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlWorkerScriptd.dll",
+      "sha256": "e74af1e4d531da59718c008b68d2c52bbf83087107f06147b108237e995a6abc",
+      "size": 245384
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlXmlListModel.dll",
+      "sha256": "ed80176420de4991bc0bef956145ba561a7f737b812bd3031d979c910dc306d6",
+      "size": 134280
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QmlXmlListModeld.dll",
+      "sha256": "e9622666771d8418d84935b7e56c25d7573e98f8aa41931417d3513d912a9729",
+      "size": 464520
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Qmld.dll",
+      "sha256": "3af050019190fb1ddaf1922e826cfe45f6ff9f72bfb755f34a1437739ed214d1",
+      "size": 17601160
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Quick.dll",
+      "sha256": "e20c0c68f756af02fcc8603a3bcf45db1649ce5c3f42d92bddff23b04e661cc0",
+      "size": 6281352
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2.dll",
+      "sha256": "531924111c72eca55e3f7ec27f10980c1c12e33242888494489cdeea9b5c0493",
+      "size": 97928
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Basic.dll",
+      "sha256": "e5e2b2a73573e891f9be6593ea70b9c85550612d8b446410b2dc39c765af075c",
+      "size": 1351304
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2BasicStyleImpl.dll",
+      "sha256": "18c5ee438603dcc4bf695c7a499d06748744355c2600945b8cd29e208359c786",
+      "size": 62600
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2BasicStyleImpld.dll",
+      "sha256": "f073dae3c29709d84e06169362ebc2cb80fbd05035dd47623cac0c706d2dbafa",
+      "size": 257672
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Basicd.dll",
+      "sha256": "c1a9234079ff1168af7dda514d526b3414914aa9b4e00b7102817db866efafba",
+      "size": 3637896
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2FluentWinUI3StyleImpl.dll",
+      "sha256": "d86ec2e2b864b56019398ca1b2bc5cf21b671e62448e1b540997dd1e483957a1",
+      "size": 129160
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2FluentWinUI3StyleImpld.dll",
+      "sha256": "44318e35f600b0e197438192a7c8eeb87a194bbcc5f09649781824fce2216e14",
+      "size": 387208
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Fusion.dll",
+      "sha256": "7213619026aaac361eabb227261473c8c86f0e4fe01de8e659848198c0e95c11",
+      "size": 1168520
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2FusionStyleImpl.dll",
+      "sha256": "429076c478445ccbd8f2fa9d928f1c9ff6bd63c8aab11773bd0a2ca9281f4d60",
+      "size": 161416
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2FusionStyleImpld.dll",
+      "sha256": "47fb297ddb61cf2f9efa1c35517db4a23cebfc092a7b3acc0b27bdf471d2f4d1",
+      "size": 475272
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Fusiond.dll",
+      "sha256": "c0b93a833eb5105716c8825144cdc901b2327248bccda2d5263a748f7141deb5",
+      "size": 3138696
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Imagine.dll",
+      "sha256": "0d3ae6e7f5bad0ccfd2ed62ce7b78ed1425a5b940415b032485c329dbca7686e",
+      "size": 2545288
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2ImagineStyleImpl.dll",
+      "sha256": "ce89130d698318ca41c795248c4208b122963ed704103dcbebc55aabfba7267b",
+      "size": 47752
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2ImagineStyleImpld.dll",
+      "sha256": "046a12c28298889885a0d9bfbe5c86a8fb05aa4a69374320890cb9c5b7324b17",
+      "size": 145032
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Imagined.dll",
+      "sha256": "89e9e838455cbeb938a3f43350408b8afd73d39d98fe9a549d8e697af4e9b566",
+      "size": 5287048
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Impl.dll",
+      "sha256": "db97d9d8758e0da7abb723b2559bfc4dcc02c9a5c908ffe04620c84bdc12446c",
+      "size": 288904
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Impld.dll",
+      "sha256": "31a71aaa3c28d32ca202d63ed57895e15d665778a6ef960e01aa5c3cc3e35b3d",
+      "size": 922760
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Material.dll",
+      "sha256": "cc8303323f8684cf6d70840d0b77cb47c7245f79024ae0842ed1599b03bdd0d5",
+      "size": 1347208
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2MaterialStyleImpl.dll",
+      "sha256": "3ebe152ba1825c284f48240529b44d78a7a78cf2056f522e2b7c5479dd1d5b44",
+      "size": 268424
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2MaterialStyleImpld.dll",
+      "sha256": "696cec0ad8389c21e321407ca8de5c5978ec2e866bc7fd6ee605245fd0ce51d3",
+      "size": 729736
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Materiald.dll",
+      "sha256": "08ad33b081f241143477377dc8952afd429dff2b802a3d9ae828a45a3555e85a",
+      "size": 3565192
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Universal.dll",
+      "sha256": "5d0924b36215577e3c6835fcbb9155958555944b16cd6e6a95e164e45b683a97",
+      "size": 1071752
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2UniversalStyleImpl.dll",
+      "sha256": "4dcdc6ef941ff86bf0aac041317c46ecb30af3fc8ffd12f3f6d0e4d223b02a4c",
+      "size": 106632
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2UniversalStyleImpld.dll",
+      "sha256": "851bfea2b94246f3ad05b3ba48b48330e92ba7d21faddaedd426f392d3302298",
+      "size": 364168
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2Universald.dll",
+      "sha256": "544e5397ca97c7ec9bdb110b20c6bdbb56e8c6c2b5a4813b32eff298f6029c50",
+      "size": 2951304
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2WindowsStyleImpl.dll",
+      "sha256": "1b637d3e5a695756c043d4ab7a5969c5caa1302b4d3695fa74e8392a13ebf9a3",
+      "size": 70280
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2WindowsStyleImpld.dll",
+      "sha256": "4ed3d067b26d48005403e2f1b1d78cc60654d5919980e514e915fdbb810b8ed4",
+      "size": 204936
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickControls2d.dll",
+      "sha256": "fb493b511b7f7a8331c24aa525cdbb3ec0a65e778691bc8923dbce4e8a24712e",
+      "size": 373896
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickDialogs2.dll",
+      "sha256": "552926012b90096e65fe42b17caac7280168cb60bdd120c1af85dd658881071d",
+      "size": 154760
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickDialogs2QuickImpl.dll",
+      "sha256": "3e8b0b1b0c154da12cfe9b3044c07111776e04add6207f08eec38c994bdd2283",
+      "size": 2041992
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickDialogs2QuickImpld.dll",
+      "sha256": "bd28a49d714eb9b6ea1a0db08691d61705ad1b17329e0df6de712ac96534471c",
+      "size": 5278344
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickDialogs2Utils.dll",
+      "sha256": "641bfa734311887d7b0dfe295b8f6458c4e496cca0a594deb175a432da70f4ec",
+      "size": 47752
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickDialogs2Utilsd.dll",
+      "sha256": "946bb00da892a280f4c0d71be8a9cc3840cc983bda38facaabd7705a5f46f3ef",
+      "size": 148616
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickDialogs2d.dll",
+      "sha256": "9ba602a8f20c75416b4de04ca3ea1afc1d5b4072c33c5c6c8e8f958fa152f06c",
+      "size": 487560
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickEffects.dll",
+      "sha256": "37a870ea3a51e8c140d2c0ea21fafd62b381f381a13a57dc28f0e83fb618ff99",
+      "size": 389256
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickEffectsd.dll",
+      "sha256": "0b2728cc792d5c4793dd9719c983be58fdaf79f97dd659f4f399ba70b83cd2ce",
+      "size": 709768
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickLayouts.dll",
+      "sha256": "010bfdadd5c1c1a58df239095d12346628483b4e1b7c943c2b8d96671a961752",
+      "size": 205448
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickLayoutsd.dll",
+      "sha256": "ac241191cbf8a0fa7d4cbfded1a9cac0f82c73557791c45ec79277a88135bdc5",
+      "size": 636552
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickParticles.dll",
+      "sha256": "51f5fe2f9446bf052bc680a59402d64318e3f2e028efb11f74dc7d596907be31",
+      "size": 629896
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickParticlesd.dll",
+      "sha256": "ebe99e78294ef068fe89183700fb3ca96fbe9f97003e029d495ce64a75b44c23",
+      "size": 1869960
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickShapes.dll",
+      "sha256": "f0d04343cbc7d643d8d901cd2353de183a11250afac1aac96614cde0afc536f1",
+      "size": 330888
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickShapesd.dll",
+      "sha256": "42e6ea4a23e7141ba1537dccc493688056019d8117787fc9d59b0ae636943399",
+      "size": 982152
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickTemplates2.dll",
+      "sha256": "12abebf6cff2d266138aed8596a862770647486265037565eb2b624ac3b87775",
+      "size": 1868936
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickTemplates2d.dll",
+      "sha256": "a3194c4913e59dbb0eb9e26044ca016787a45bb13aaf1f949bc31578880e5c3e",
+      "size": 5517448
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickTest.dll",
+      "sha256": "17918eac5dd3d42b09ad1eac784513200a19ac068e84f214f4332c00ad764332",
+      "size": 304776
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickTestd.dll",
+      "sha256": "7990f8c97ea6bf3f44e2ac9a01a2ac8f54da4ecd16c6753cb6f9faf31068c26d",
+      "size": 802952
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickVectorImage.dll",
+      "sha256": "1d5d346837090c864bf87895783aa4de93c38f4b7aed96f5b52f47b9366a966d",
+      "size": 55944
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickVectorImageGenerator.dll",
+      "sha256": "822d4b532dc393f195058b265a9f14ad6532fe84009a7cc5135e091cf87e03b8",
+      "size": 173704
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickVectorImageGeneratord.dll",
+      "sha256": "a9b5177242d98bcbb85b075a43e732a9c0fa1f82e6466ad2b41ebf4262d1f13e",
+      "size": 521352
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickVectorImaged.dll",
+      "sha256": "955694d2a27d60d2edbcdc35912c4d7fd56db506b745cc6b4b0350f1d2bd7c26",
+      "size": 233608
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickWidgets.dll",
+      "sha256": "c7d3b790568a52f9d58278518595ef24eac2a19dec2bb9704b951383d8e4a389",
+      "size": 118408
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6QuickWidgetsd.dll",
+      "sha256": "a73279a14f6bb07a8ce28c8b0c98dde721480755f1d71bffad4e5cbdabb4cc18",
+      "size": 382088
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Quickd.dll",
+      "sha256": "0d159ddd36c321805efa6ef73fbbedc72e0360c0bab1956e7f6433fa2070cb78",
+      "size": 18240648
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Sql.dll",
+      "sha256": "1cc82a24399b904b955465810f89218f485dd8227fbc625a7da36ebcce55c480",
+      "size": 307848
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Sqld.dll",
+      "sha256": "4c7ff2552a343334ba0ca230c1d0137009193bdbf3da6b08b8efa93aad76a295",
+      "size": 994440
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Svg.dll",
+      "sha256": "efaf94c5c757a430ec5b89fc209089b14171b5cce945db961c32264f1cc99f80",
+      "size": 528520
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6SvgWidgets.dll",
+      "sha256": "9be10c582aff5a8e46dc412bc36bc41d42c84a621bfd1d917da16578cb651a1b",
+      "size": 58504
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6SvgWidgetsd.dll",
+      "sha256": "0c60a36677e990b502cae7c21f4aab92e3c83b0b207d2c2a05b826546f829da2",
+      "size": 131208
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Svgd.dll",
+      "sha256": "c485ebe3a8dd12e2e0bb3b58fe73bd3d347dbf4f12dbe0c7b66182505cad5d65",
+      "size": 1442952
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Test.dll",
+      "sha256": "be5ea9ff96d2b48f4246c1a402f678a397924ab9acbbfa7edfba590b6962f594",
+      "size": 382088
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Testd.dll",
+      "sha256": "b52bf27c6c3ac46b4eb3dfbab991897b0468fbea8d229d0bddbf1df0b9382f00",
+      "size": 1261704
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6UiTools.dll",
+      "sha256": "61acf3281d4fa2f34ddc50495e01d110e0740db5c246c4a21f3bd1b294f01b59",
+      "size": 704648
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6UiToolsd.dll",
+      "sha256": "16c0de126efa634e0040cd17937c349493f3370c7ca037f2bce65bba5769c8b3",
+      "size": 1968264
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6WebChannel.dll",
+      "sha256": "a53790ea664f83cced0a40e5f6cd69b9f093dbcd947a4927cfd9202fcfe68666",
+      "size": 242824
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6WebChannelQuick.dll",
+      "sha256": "62fe4f6a1d29352e28074bd3be77989b123206593c2201d03588e9b74702ed56",
+      "size": 62600
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6WebEngineCore.dll",
+      "sha256": "24e44ce56b05e752d752b5daab1e87325ae30a5747c34cc988d8594c89b1d02b",
+      "size": 154433672
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6WebEngineQuick.dll",
+      "sha256": "8fdfe657cade75f79a0683bbae833b81492a694e07c9ba9abd9bc236e40e02fe",
+      "size": 596104
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6WebEngineWidgets.dll",
+      "sha256": "7c4d98f933ecbd63fd33322ebef33915565567eac9ba86731955d60690f908dc",
+      "size": 185992
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Widgets.dll",
+      "sha256": "d34ef78b3d3b5506ee8279ce6efbfc263d773b74860af76e66b0715346897a3a",
+      "size": 6500488
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Widgetsd.dll",
+      "sha256": "5ad5bebe5009d0ef7e8087a14da53313387c46814f6b216770c841b3a4749110",
+      "size": 16912520
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Xml.dll",
+      "sha256": "49a4a08b1bae4fa28cc5106de5ce5e319562e50e64c6e9589ab4134d66f0c2eb",
+      "size": 156296
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Qt6Xmld.dll",
+      "sha256": "25641d02f5e56f50fdf2e10917d0413d0ee7769a337c4c5c9b78996f6dd9bbec",
+      "size": 419976
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/QtWebEngineProcess.exe",
+      "sha256": "414f962d7b5b0698b3d8a7ccdc5c1b8ed68e71a36e888b4c9d751246b621d712",
+      "size": 675976
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/Sara_Radar.Qt.exe",
+      "sha256": "87fb31306c57cd4f5a272b3b49fbb57fd4470db767a796e00907dc595a04de27",
+      "size": 707072
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-handle-l1-1-0.dll",
+      "sha256": "62c538d64ec9283704656473226f8f791a6559104431e4af75c99b1bab363af8",
+      "size": 1024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-handle-l1-1-0.exp",
+      "sha256": "20998eb64dc8cf52ca5eb708648c9a143a1ca03e71776533416dad1c87bc27a7",
+      "size": 1028
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-handle-l1-1-0.lib",
+      "sha256": "40ebf69240f93f8b38cd27d0b1310ff7cad6ed334ccbda962a8249bca18c5fa3",
+      "size": 2120
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-realtime-l1-1-1.dll",
+      "sha256": "ce14397b030c8de7b84384f80e3bb6906367b18aa13db3970ed8eab6a5fe2754",
+      "size": 1024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-realtime-l1-1-1.exp",
+      "sha256": "a8a16e034c30fd0fecf8a3477187ac62e286f91cdf5e839c0d56c1bcb568c488",
+      "size": 1089
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-realtime-l1-1-1.lib",
+      "sha256": "d8d98b4596c430936c1bc6a2578dbcf695a22431904120bd0327944c144060e7",
+      "size": 2210
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-winrt-l1-1-0.dll",
+      "sha256": "07640d5f667e3ea18f8706c42840b42a2b89612c3087a07ac9c1b9feb87a65fc",
+      "size": 1024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-winrt-l1-1-0.exp",
+      "sha256": "3e7d1f8dcffc0396e07ada5de245b6b96fce0c93681a0415a0b2b92549b1105f",
+      "size": 1464
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-winrt-l1-1-0.lib",
+      "sha256": "83e4ee165cd2116e39dc52771c538edff19f708b13b14c0f2562835bf7ec86a1",
+      "size": 2776
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-winrt-string-l1-1-0.dll",
+      "sha256": "c94eaab97209f19d9f96d5aee52cab5847063109a42f37fe7baf4365317fcef2",
+      "size": 1024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-winrt-string-l1-1-0.exp",
+      "sha256": "222a3471fadc29ce2b18ca70a2210c9ca5f22e7ce15015da4d8295efbef4849e",
+      "size": 1592
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-core-winrt-string-l1-1-0.lib",
+      "sha256": "c3951a921c4e18bd33557540d0492eb7011d0592f00d74e31c428fd6cc992647",
+      "size": 3012
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-convert-l1-1-0.dll",
+      "sha256": "47f94b926ef5dc832276df27ee8f7b6a93e791de3b101ec22d2d65cddf3f4758",
+      "size": 26016
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-environment-l1-1-0.dll",
+      "sha256": "cf4199e3d8235405ab760756ba7437cfa56f1b1cdf86efc9ec990cee0bdced31",
+      "size": 21920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "sha256": "45b1e85cc8c06f459ca7598a3869cafb90178b32b98d9e189cf538ead0b269f4",
+      "size": 21960
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-heap-l1-1-0.dll",
+      "sha256": "5d04b3ea84f8bb033590355248b49a73b028ab7d5a6fae614dcef609dc3696e1",
+      "size": 21960
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-locale-l1-1-0.dll",
+      "sha256": "4beebb761db4a1e425366cec5dd3709a6a8ef11b30f033c452d43ac2ee31f889",
+      "size": 21920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-math-l1-1-0.dll",
+      "sha256": "beca2a8aeb8ba2cf1a393be834595360a106285698c4899f64d7c0659873bc6d",
+      "size": 30112
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-runtime-l1-1-0.dll",
+      "sha256": "21c36724f8c635123fa6fbf81f2b9141908549e4f2e38ca981779de6ec448c60",
+      "size": 26016
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-stdio-l1-1-0.dll",
+      "sha256": "0663adafd319815d753faf90617c7d30c8ffdb01bcd8c00f28e62b974c1a8c8d",
+      "size": 26016
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-string-l1-1-0.dll",
+      "sha256": "256382240e11a98a6798a232e56d47940ff1046f1e173dee67c13e70a51c068a",
+      "size": 26016
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-time-l1-1-0.dll",
+      "sha256": "a7cf2723c909a2061fafcfdf0cc121ea6bc646b609f549c3b658624af9eac0c4",
+      "size": 21920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-crt-utility-l1-1-0.dll",
+      "sha256": "f14227575dbb1a81a767a66c191a18b46c10fcffb32869cf4e79bb8c57c93bec",
+      "size": 21920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-power-base-l1-1-0.dll",
+      "sha256": "a3bd057edc5840fb2f1a752b6edd9f302028fa201b85546f902d3e0b3ca1c23e",
+      "size": 1024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-power-base-l1-1-0.exp",
+      "sha256": "ea7280a6ff585726ee31ad5d4282666efcc2d36b84848675307aa8522a7574d5",
+      "size": 1033
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-power-base-l1-1-0.lib",
+      "sha256": "8d321404a1371ea996b81f42d86cb93ae56609b1062ad8f59117ff23ec19946f",
+      "size": 2118
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-shcore-scaling-l1-1-1.dll",
+      "sha256": "2636a612795101ee1cbec9d6f98c78090e18cdf131aba946196f82fe929fd866",
+      "size": 1024
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-shcore-scaling-l1-1-1.exp",
+      "sha256": "81aef7efd802091678d36631b21b4ae9f6e452bee106aac1e4fdd440cefd94af",
+      "size": 1193
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/api-ms-win-shcore-scaling-l1-1-1.lib",
+      "sha256": "346fe1fbe34d1bbf7cfa4eb1668083c9ff3afcc0739be266981fa34608d58eae",
+      "size": 2400
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/handle.exp",
+      "sha256": "a0a585d231217773c27d48cf56669cf9f745a58e1fcb488a5f2cd60810ae4272",
+      "size": 1008
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/handle.lib",
+      "sha256": "40ebf69240f93f8b38cd27d0b1310ff7cad6ed334ccbda962a8249bca18c5fa3",
+      "size": 2120
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/platforms/qwindows.dll",
+      "sha256": "12577a7c4f2230bbea53f279573d7e3d1a08d631197855481e1e1580f61bb877",
+      "size": 907912
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/power.exp",
+      "sha256": "311f66fa29f5b1ace56213110a244d457270a3953ab64b2548bf8be68c0d034f",
+      "size": 1009
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/power.lib",
+      "sha256": "8d321404a1371ea996b81f42d86cb93ae56609b1062ad8f59117ff23ec19946f",
+      "size": 2118
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/realtime.exp",
+      "sha256": "ddb1ece9adf944654886951847b52278b8ca975bf4acf53ec0dd40fcc2544bbc",
+      "size": 1065
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/realtime.lib",
+      "sha256": "d8d98b4596c430936c1bc6a2578dbcf695a22431904120bd0327944c144060e7",
+      "size": 2210
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/icudtl.dat",
+      "sha256": "8303f5c69c0a283d5865f087cc22ee30254c12eb9a3a470a285f94537ae2bcf2",
+      "size": 10717680
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/qtwebengine_devtools_resources.pak",
+      "sha256": "51e66b86f47391457c11b0aeeba738e3784cc659fc4846d7e9a406052b28a468",
+      "size": 9650128
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/qtwebengine_resources.pak",
+      "sha256": "37e78841121e87413550b78b25eacdf70aeb10b0abaae4b9990e4bbf65517f63",
+      "size": 2092794
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/qtwebengine_resources_100p.pak",
+      "sha256": "4d1e718d200ceabe3d11065f7828e5d92eb2542f30fc46abb411451c94a692e5",
+      "size": 168825
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/qtwebengine_resources_200p.pak",
+      "sha256": "09b1666465a4eb42eec46b28265156646c4d1619a35644b384849865111b1ce5",
+      "size": 234933
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/v8_context_snapshot.bin",
+      "sha256": "deb61bf836a9e0ff5bb3ccd19281c4f3f85ecfdd9b3444e3598ce43da2a90dc3",
+      "size": 679293
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/resources/v8_context_snapshot.debug.bin",
+      "sha256": "c3f4665caef882500a2e137178eff31c819336694a7688aa4006a07d4fd1a3cd",
+      "size": 2127320
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/shcore.exp",
+      "sha256": "9d8fb770d5f184acbcf32ad4e3ea11d4b35df11b89d683a218b36dbe9073c472",
+      "size": 1165
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/shcore.lib",
+      "sha256": "346fe1fbe34d1bbf7cfa4eb1668083c9ff3afcc0739be266981fa34608d58eae",
+      "size": 2400
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/styles/qmodernwindowsstyle.dll",
+      "sha256": "33f30e3ed3159b607cac9fb13c478f3e1059b63b39201194ee5f67d239180f01",
+      "size": 215688
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/am.pak",
+      "sha256": "e62fda24f0e806d51b70707fe56ae138eac36c4645e347fc0b53726d2b6a0cf7",
+      "size": 781347
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ar.pak",
+      "sha256": "6e5c49ac07ab287e79580378e1731e7950c24c335e1ad549b65b2131b82806fc",
+      "size": 855714
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/bg.pak",
+      "sha256": "2f3c8259bd1dabfd0c6d31be5598ced8d9f35cbe9d93929e8faa21ec7dab0e49",
+      "size": 889706
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/bn.pak",
+      "sha256": "0c951017fdd5c0696d2d7da5b8f988aec1a246e0df0cbbb88ff4968765ba2fbc",
+      "size": 1149788
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ca.pak",
+      "sha256": "6667d847dda51d170ad50e7446fcd55de4e235c7c99b114647ae023a7eeef933",
+      "size": 541847
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/cs.pak",
+      "sha256": "f69baf310d42d85f519a04f1031a7c404e847a62f5f9b814f54f42342645b3ed",
+      "size": 558626
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/da.pak",
+      "sha256": "a117768163238d62a28429f05d6e0249b11e8a1b12fb327e919331fd1f15bc81",
+      "size": 504784
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/de.pak",
+      "sha256": "511e825c50eedc6b7b09ebe035ad49d632bfb6fa98ad15df83186e5d0d68f85c",
+      "size": 539108
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/el.pak",
+      "sha256": "0a53a862d210ae3819bba11cea77aa39d394460e8aa8b9898cb229919786b508",
+      "size": 976321
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/en-GB.pak",
+      "sha256": "4cf541071433845b6060f78c23b696d8447889c9b4f3b9aa9494cf889490c944",
+      "size": 439110
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/en-US.pak",
+      "sha256": "52ce6f7bc358dc5864d5ec1d0df2e3eee269a965137eaebd70dcabb760595e15",
+      "size": 443577
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/es-419.pak",
+      "sha256": "57ab2157a8439f07251a33180bf1baf1cdbfa0dfa1324e3f38d289f672efe4d6",
+      "size": 533730
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/es.pak",
+      "sha256": "ea72b4fb0a0cf838d32454148c7155a088197b9fc5ce8e570887559977183ab2",
+      "size": 533760
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/et.pak",
+      "sha256": "cc2e193fd1c732e637ed19bed32eeb4998817b88a83083717ad8e11e1d1bcab5",
+      "size": 484644
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/fa.pak",
+      "sha256": "c51d3ef16f037212f0fcdca4e777e1dbd8e19c543c2f1f6f70b693daa7aa8604",
+      "size": 793200
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/fi.pak",
+      "sha256": "8f3bdb43b5be0bf5e4dbf560ebf80f6b0365ba71f575c34460fce8a87193c3a6",
+      "size": 494986
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/fil.pak",
+      "sha256": "70c3b608ce351ccd43d5e743d484f76e42f7e7d79184d30e2f135c32f9e2689b",
+      "size": 560590
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/fr.pak",
+      "sha256": "2b58ece24e9cb988cffaefdafa58fde70f464d09c1bff08bdec64205a129c3ea",
+      "size": 577786
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/gu.pak",
+      "sha256": "af8f3742a146a3e44be6347428a596566990ab365af29e5b5d0963da0f313c06",
+      "size": 1128186
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/he.pak",
+      "sha256": "3e1c454f3c6c662ecef60c4a19e97e7e02125e0813c1154b86e0d0fbf12c92b7",
+      "size": 695469
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/hi.pak",
+      "sha256": "6c2feb223f948b1498e30d6d9276f9d882a37f16ac022ff9db7733a0faeba585",
+      "size": 1189447
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/hr.pak",
+      "sha256": "81f3235d956166b91e2f36c1448d4dfb264cff27f1c3535476dcc0cb48c232dd",
+      "size": 538998
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/hu.pak",
+      "sha256": "621f49508677fe65b359081d816af7648e3f94d2efb182365222e0f6622a4c4d",
+      "size": 580195
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/id.pak",
+      "sha256": "8092ea0be1a1baea57c7934d17256386063ee9aebf50ef80779239769d3e65bd",
+      "size": 478395
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/it.pak",
+      "sha256": "933e3a7084ed12a9ae47c7d1b048b83ffdf1bee92caacdbb5492d46308854c7f",
+      "size": 527438
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ja.pak",
+      "sha256": "f116ba905afb5a39c35fc9df66c81088886a67105a75895cb051dd82453af8d3",
+      "size": 643253
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/kn.pak",
+      "sha256": "02c832c617f0e879e70781866342bba7409358a3f629673f3af5ea4cfe20857b",
+      "size": 1293777
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ko.pak",
+      "sha256": "0c087d586837e2d476845688f655365ee332514afd17dac6362ad4992b5960fe",
+      "size": 544149
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/lt.pak",
+      "sha256": "fc4831677d5793692d65bf0e095260038371c0bcab267ac9328da9857b1f5c60",
+      "size": 584153
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/lv.pak",
+      "sha256": "606a912507e5d735175bba8b355d0ea0b9d6471cfbfeb85f1b399f052bc44a16",
+      "size": 582841
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ml.pak",
+      "sha256": "037b766f0ccc6d0d34202aa619b6151806e2221bf124d73ce30e794cd43dd6bf",
+      "size": 1344838
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/mr.pak",
+      "sha256": "9fd77e794363f71e06ac21afd1fb58727fd7b92fa83efcaba955a8ae7121c061",
+      "size": 1104834
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ms.pak",
+      "sha256": "941338e9bb4914771daa8de06e5b4dfbe72a5b7a3b04225367985ec8728bbaeb",
+      "size": 501284
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/nb.pak",
+      "sha256": "5864b125bc9c42a05c1394a60934859c60c223ec51dc3ae045685f38d4f75702",
+      "size": 486437
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/nl.pak",
+      "sha256": "1d6cfe8fde206ee3157e6dde6131a125b22972b111f8b7b86677822300525db9",
+      "size": 501887
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/pl.pak",
+      "sha256": "342500c38de51cad1015e56002a3c0836be664979d9a1a71c3229e3255103c8c",
+      "size": 560921
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/pt-BR.pak",
+      "sha256": "e6c8918e5267bb2659cde46799a8a675060aeda29cdd2121d98e82c5f65ee5af",
+      "size": 527380
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/pt-PT.pak",
+      "sha256": "b72ef278c620faa82853fb73096b5701d8a7850bdacc6e34d590653160068e5c",
+      "size": 530245
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ro.pak",
+      "sha256": "bda5ed6650d8faa63d4db0df851743e49c8be427164194569ad7532854b65a0e",
+      "size": 550557
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ru.pak",
+      "sha256": "a8cb632a29c9329b5329415a22490a9c93897c36403501bc087c24c53e16bbbf",
+      "size": 901911
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/sk.pak",
+      "sha256": "1ddb2f2013fd48bcda4d70c32c33a401058879eb15b0f464ca332ddb9362a9f1",
+      "size": 567927
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/sl.pak",
+      "sha256": "245ed1d269f54b7624261ed8145e4257168db560242c24368d3e8149a94e118d",
+      "size": 544950
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/sr.pak",
+      "sha256": "b0528612ad86b77946b74b7ce1e7110774d8eafcba45b8ebc84ac05846b590ea",
+      "size": 838514
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/sv.pak",
+      "sha256": "23746b832381cfb71bbfa4443e8ea1cd1a27dfeb99c79d8c2af65253e977a6c4",
+      "size": 489396
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/sw.pak",
+      "sha256": "06b8d54a8fe35316a86f22754c488d2143e3924d7819b1ba45d077ce01071a5b",
+      "size": 515914
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/ta.pak",
+      "sha256": "8bcb7949d727cb8408c0cc9daac2a35bfd2e6df87a7efcc90a0b0200631b0a60",
+      "size": 1333751
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/te.pak",
+      "sha256": "3df47ddabcf694aa8c5ced286949531dd2a24d8b3aa9a9cb2863d461d924574b",
+      "size": 1233862
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/th.pak",
+      "sha256": "35d4168a6c0878aca9d0df4c42a2f04e01c104671dfd3bb48b4856aa3b74ec99",
+      "size": 1036052
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/tr.pak",
+      "sha256": "679693ff7cc288465d9baf72331d212cf9899ee20c7f31ea58122d93be1a680f",
+      "size": 526301
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/uk.pak",
+      "sha256": "163c5fbf62ab2c5d2feb47720286a6ceecdc62a2e521193d4b870c69159edee6",
+      "size": 901304
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/vi.pak",
+      "sha256": "32f6843e2449ef31bbac23eeb4b60f3cb720c429e64ff9b0416be1a5e6369515",
+      "size": 623712
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/zh-CN.pak",
+      "sha256": "186902f0a456cfa6264a1beebab489d1b4f862c410662ca6b6ddd62402d3e452",
+      "size": 450504
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/translations/qtwebengine_locales/zh-TW.pak",
+      "sha256": "567ddf17b3b28e480e5dc598509d0c795b4045bbd307fa239d267f57705210b8",
+      "size": 445263
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/winrt-string.exp",
+      "sha256": "427b753c337b4d521bef0c5e6ec026b4fe1f1430d8947b26141e539dda850f7a",
+      "size": 1572
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/winrt-string.lib",
+      "sha256": "c3951a921c4e18bd33557540d0492eb7011d0592f00d74e31c428fd6cc992647",
+      "size": 3012
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/winrt.exp",
+      "sha256": "8d9680492e237c56cb6d169d94e6858e59cca63003e450c7061f9a30a6ac9586",
+      "size": 1444
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Qt/winrt.lib",
+      "sha256": "83e4ee165cd2116e39dc52771c538edff19f708b13b14c0f2562835bf7ec86a1",
+      "size": 2776
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/card.html",
+      "sha256": "590aae9c0219fb9701fe7759fc0ee2452e1d9de6b9ea0bfd60c85f1b7e41ac7c",
+      "size": 452
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/login.html",
+      "sha256": "43dc2a1a17319aac5ec5cf63b009a16bd4afc92111d10807f3bb729b92669dc8",
+      "size": 607
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/office.html",
+      "sha256": "640cf8d97aa564b21c22a09ea8ab0f5ebaa0a50660676a297d23b599b569f8b5",
+      "size": 810
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/properties.html",
+      "sha256": "3014df574a4259341c430aaed5cb590a1af00462a405d2a26d657714c541c950",
+      "size": 3339
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/property-form.html",
+      "sha256": "05c15f0764c83dadd1edfbe6a334202832f2aba47baed12e01a89390a49e9ceb",
+      "size": 1321
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/property.html",
+      "sha256": "bd81fda9747f20ff4b382acdbcc095402e08a8ae4aeeeadc4525f6827ee4d570",
+      "size": 1233
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/setting-row.html",
+      "sha256": "160b60832248d707f94d06a97299edb21b9d7f0808a030484c7cf5ef0d0da2ad",
+      "size": 119
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/user-row.html",
+      "sha256": "75b9cce63b4366af25a1cc2727ff26611375634b09cc35a5618b5dda9895b244",
+      "size": 186
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/users.html",
+      "sha256": "1d5662034ce0229adcbc5e3f456a9f0f4830fe6a3941e0f30bd45a95b7523735",
+      "size": 766
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/web-link.html",
+      "sha256": "10d663ca58e34bdd81a8c68fedb22073187b3ae9cafd4e6820698848d39785a8",
+      "size": 297
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/web-site.html",
+      "sha256": "12e030caadc922485c0511103153f1ba0d8af3bd4f26e0367206910f038e4e4b",
+      "size": 201
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Templates/web.html",
+      "sha256": "881aaf582693aea3ef8a413c8ce94c520e634e96a612d6bf196328a91baeb10b",
+      "size": 1811
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Update.cmd",
+      "sha256": "316600d1f192b6acbb964e303c913537e07d5a0653f1e900297bdbab35522486",
+      "size": 2094
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Updater.exe",
+      "sha256": "694eb261d57b24d40a65c1ef4d01e10a6a8de2670910a4e58fbf47b15d42ed13",
+      "size": 1783296
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts.css",
+      "sha256": "ec3addf47d0cdf8ae6f4eab269ba332fbffac7af4d3cce2b46435ea28ac55f52",
+      "size": 3997
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/OFL.txt",
+      "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+      "size": 4391
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-Black.ttf",
+      "sha256": "df4e257be9de1574d11ba2970c69228a7db24174913ff7f776bbf00a9aa5dc1b",
+      "size": 123376
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-Bold.ttf",
+      "sha256": "f635fdbea28f265de395ba83b4b1570dcf2f58d13c65469e61903b1c2d2ae723",
+      "size": 123036
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-ExtraBold.ttf",
+      "sha256": "5181c2e436cf1d5cf1c5631821b43d81881dca040a12c9a442ef5dc0007001cf",
+      "size": 123324
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-ExtraLight.ttf",
+      "sha256": "2b04d18ff3960a3ffd04ef0e5ab8ad8d1efb935280de9277b008d0d66462489f",
+      "size": 123292
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-Light.ttf",
+      "sha256": "9ab4f094b861b7d4e318f01953b9771ddeb189d7c79bbb3989d5a95a4b07ff60",
+      "size": 122920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-Medium.ttf",
+      "sha256": "b986623e4ddef10755e04be39f8ea7bcb1dc08bfe8dd0aa6af395736f256ad4a",
+      "size": 122656
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-Regular.ttf",
+      "sha256": "b69fd4c680b8f3f225feabcc655a2c585d97627b8f5f5c0f9985e894069f3a56",
+      "size": 122752
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-SemiBold.ttf",
+      "sha256": "3f239d8364c14ee32c46b6839fa197c28958358b82a9673d2c6acc8506d78bc5",
+      "size": 122920
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/fonts/Vazirmatn-Thin.ttf",
+      "sha256": "8bab0e05692e16bf6aef1a2fed32a45695f4a4f44bebcfed873b6ab1c9d32d2c",
+      "size": 124232
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/index.html",
+      "sha256": "1b686e90e8f19c28cf9377060c219b874d32895871820145d852b065efb04a48",
+      "size": 839
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/ip-warning.js",
+      "sha256": "19323d2ab6f13d55a6cb3e3691d18cc71ce0506a5fc21e4aa8df984a228b363c",
+      "size": 1468
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/list.js",
+      "sha256": "2d413aa92207b9dd243a18e71387b69b04f592d18377d47b144f29ef9cd3632b",
+      "size": 33377
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/menu.js",
+      "sha256": "616c8ee4c78d8b6a080db602eb14a4201042be087770ebf4fd7568137a76ab42",
+      "size": 1936
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/network-offline.png",
+      "sha256": "5c38f9eedb3ef71898c88556fe0fd53205bf456a193a55509f491341ed17f6ae",
+      "size": 5564
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/network-online.png",
+      "sha256": "573ca391da6afcfc6a0099e8417389f31a9d71a5d68dc85142c9600f8cc8f0c5",
+      "size": 5566
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/photostory.js",
+      "sha256": "69b9ca835fbe6d4a74f54bc982d03e64588341015426f94eef05c79a9c2be6d2",
+      "size": 21994
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/photostory/template.png",
+      "sha256": "88fb284731cf0c9a678b5cdeab0ff86803d922965b8cf38a0a807b5e29d4dccd",
+      "size": 589479
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/property.js",
+      "sha256": "ddbb66d1982ed91d4ede9d4e9592d0bb21c8fe7fd399f8de763fda137a7c0647",
+      "size": 36174
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/restart.js",
+      "sha256": "56b5e6f51bf9972e835afeec3677e231eefc0b7975b329cc4638795f0f783e84",
+      "size": 581
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/sara-radar.css",
+      "sha256": "620fbbf9ae0ddff22953c0303362ad535daef6ba588e6706114f6f21147d3e6c",
+      "size": 94543
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/sara.js",
+      "sha256": "cc6119f09468c4cfae8b7f99daebf22179b7bb5d986c943667eca54d084b991a",
+      "size": 83959
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/shutdown.js",
+      "sha256": "5f5a4f30a08a91e3b6170fec8417f4f851dcad8ea484a48805c5e5e12bf959b3",
+      "size": 3078
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/tray-close.js",
+      "sha256": "368472f36f9d507b8b833d9abe866b124b3f996452324ca79c07df2bb25b9ba3",
+      "size": 749
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/users.js",
+      "sha256": "c343b8a6fb225afebdd85361df14085572c55ee72437a5589801b401969abda6",
+      "size": 9326
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/web-globe.png",
+      "sha256": "d199c16737a8625c47d79887c14c353554a59e6c302ff3a7b1ebb21b4ccaed3c",
+      "size": 6376
+    },
+    {
+      "path": "Files_Sara_Radar/Sara_Radar.Web/web.js",
+      "sha256": "56efbae3b22c8ed405f0d01676b409928484f10791ff1027ee989c106b172b84",
+      "size": 43638
+    },
+    {
+      "path": "Sara_Radar.exe",
+      "sha256": "328ba46678f3579a24451965892e05fdcd062f2e0ea449d599e17222eb0820de",
+      "size": 4438016
+    }
+  ],
+  "format": 1,
+  "items": [
+    "Sara_Radar.exe",
+    "Files_Sara_Radar/Sara_Radar.Qt",
+    "Files_Sara_Radar/Sara_Radar.Web",
+    "Files_Sara_Radar/Sara_Radar.Templates",
+    "Files_Sara_Radar/Sara_Radar.Firewall.cmd",
+    "Files_Sara_Radar/Sara_Radar.Update.cmd",
+    "Files_Sara_Radar/Sara_Radar.Updater.exe",
+    "Files_Sara_Radar/Sara_Radar.Icon.png",
+    "Files_Sara_Radar/Sara_Radar.Update.json"
+  ],
+  "product": "Sara_Radar",
+  "version": "1.2"
+}
